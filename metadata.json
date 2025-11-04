@@ -1,0 +1,5 @@
+{
+  "name": "CogniMatch: Memory Game",
+  "description": "A simple 2D Memory Matching Game designed to help track cognitive metrics, potentially for early Alzheimer's detection research. Players match pairs of symbols on a grid, with difficulty increasing each level. Gameplay data like time, attempts, and accuracy is recorded and can be exported in CSV/JSON format for analysis.",
+  "requestFramePermissions": []
+}
